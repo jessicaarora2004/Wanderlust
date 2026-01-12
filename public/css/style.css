@@ -1,0 +1,79 @@
+.navbar{
+    height: 5rem;
+    color: wheat;
+}
+.fa-compass{
+    font-size: 2rem;
+    color: #0d6efd;
+}
+.nav-link{
+    color: blue !important;
+}
+.fa-compass:hover{
+    color: orange;
+}
+.f-info-links a:hover{
+    text-decoration: none;
+    color: rgb(97, 97, 190);
+}
+.f-info-links{
+    width:100%;
+
+}
+.f-info-socials{
+    
+    font-size: 1.2rem;
+    margin-right: 1.2rem;
+}
+.f-info{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 5rem;
+    background-color: bisque;
+}
+.cards{
+    border:none!important;
+    margin-bottom: 2rem;
+
+}
+.card-img-top{
+    border-radius: 1rem !important;
+    width: 100% !important;
+    object-fit: cover !important;
+}
+.card-body{
+    padding: 0 !important;
+}
+.card-text{
+    font-size: 1.2rem;
+    font-weight: 400 !important;
+}
+.listing-link{
+    text-decoration: none;
+    color: black;
+}
+/* card effect */
+.card-img-overlay{
+    opacity: 0;
+}
+.card-img-overlay:hover{
+    opacity: 1;
+    background-color: rgba(245, 222, 222, 0.5);
+    
+}
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.container{
+    flex: 1; /* to push footer to the bottom */
+}
+
+/*show page card*/
+.show-img{
+    height:30vh;
+
+}
+

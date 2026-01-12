@@ -1,0 +1,7 @@
+A new npm package-> EJS Mate (for improving templating){
+    like boilerplste code for our templates [CODE THAT IS SAME FOR ALL THE PAGES EG:NAV BAR]
+}
+
+* To get the compass icon we had to go to ->" font awesome website " , copy the code
+and paste it with href="were you want"
+Also , go to ->"font awesome cdn " and paste the link in boilerplate code to be able to use these icons and see them 
